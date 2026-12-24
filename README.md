@@ -1,61 +1,9 @@
 # Royce J. Porter
 
-## Cybersecurity Engineer | AI & Cognitive Security Researcher | U.S. Army Veteran
+**[View my résumé (PDF)](Royce_J_Porter_Resume.pdf)**
 
-Welcome to my professional résumé repository.
+I’m a retired U.S. Army Staff Sergeant with a B.S. in Cybersecurity Technology from the University of Maryland Global Campus. I’m seeking internships and early-career roles in AI evaluation, cybersecurity engineering, and detection engineering.
 
-I am a cybersecurity engineer and researcher focused on developing explainable AI, cognitive security, decision-support systems, and defensive cybersecurity technologies.
+My volunteer research includes building a Python prototype to flag possible social engineering in email, checking its results against labeled examples, and documenting false alarms and missed threats. My Army experience includes leading teams and briefing decision-makers on operational risk.
 
----
-
-## Download My Resume
-
-📄 **[Royce J. Porter Resume (PDF)](Royce_J_Porter_Resume.pdf)**
-
----
-
-## Areas of Expertise
-
-- Cybersecurity Engineering
-- AI Security
-- Explainable Artificial Intelligence (XAI)
-- Human-AI Decision Support
-- Detection Engineering
-- Threat Hunting
-- Defensive Cybersecurity
-- Python Automation
-- Systems Engineering
-- Zero Trust Architecture
-
----
-
-## Professional Profiles
-
-**LinkedIn**
-
-https://www.linkedin.com/in/royce-porter-j/
-
-**GitHub**
-
-https://github.com/RoyceJPorter
-
-**ORCID**
-
-https://orcid.org/0009-0005-5799-9884
-
----
-
-## Current Career Focus
-
-I am actively pursuing opportunities in:
-
-- Cybersecurity Engineering
-- AI Security
-- Detection Engineering
-- Security Research
-- Systems Engineering
-- Defense Technology
-
----
-
-Thank you for visiting my GitHub profile.
+[GitHub profile](https://github.com/RoyceJPorter) · [Security engineering labs](https://github.com/RoyceJPorter/security-engineering-labs) · [LinkedIn](https://www.linkedin.com/in/royce-porter-j/) · [ORCID](https://orcid.org/0009-0005-5799-9884)
